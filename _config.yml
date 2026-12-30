@@ -1,0 +1,5 @@
+title: Microbeta
+exclude: [README.md]
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
