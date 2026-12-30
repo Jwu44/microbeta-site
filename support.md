@@ -5,7 +5,7 @@ permalink: /support/
 
 # Microbeta support
 
-Questions, bugs, or ideas: [feedback@microbeta.io](mailto:feedback@microbeta.io).
+Questions, bugs, or ideas: [microbeta.app@gmail.com](mailto:microbeta.app@gmail.com).
 
 For a bug, it helps to say what you were doing, what happened, and your app and iOS versions.
 Screenshots help too.
